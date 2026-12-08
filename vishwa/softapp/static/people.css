@@ -1,0 +1,135 @@
+/* General settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8eaf6;
+}
+
+/* Navbar link colour (light background) */
+
+.navbar ul li a {
+    color: #25136b;
+}
+
+.navbar ul li a:hover {
+    color: #ff8000;
+}
+
+/* Main people section */
+
+.people-section {
+    min-height: 650px;
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8eaf6, #fce4ec);
+}
+
+.people-section h1 {
+    font-size: 36px;
+    color: #25136b;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 55px;
+}
+
+/* Horizontal profile layout */
+
+.people-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Individual profile card */
+
+.person {
+    width: 175px;
+    padding: 22px 12px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Profile image */
+
+.person img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #6c63ff;
+    margin-bottom: 15px;
+}
+
+/* Name */
+
+.person h3 {
+    font-size: 17px;
+    color: #25136b;
+    margin-bottom: 10px;
+}
+
+/* Designation */
+
+.person p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Hover effect */
+
+.person:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+
+footer {
+    background: #ff8000;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    width: 100%;
+    position: static;
+}
+
+/* Responsive design */
+
+@media(max-width: 700px) {
+
+    .people-container {
+        gap: 20px;
+    }
+
+    .person {
+        width: 155px;
+    }
+
+    .person img {
+        width: 125px;
+        height: 125px;
+    }
+
+    .people-section h1 {
+        font-size: 28px;
+    }
+
+}

@@ -1,0 +1,147 @@
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+}
+
+/* Navbar link colour (light background) */
+
+.navbar ul li a {
+    color: #25136b;
+}
+
+.navbar ul li a:hover {
+    color: #ff8000;
+}
+
+/* Contact Section */
+
+.contact-section {
+    min-height: 650px;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #f4f4f9, #e3e5f5);
+}
+
+/* Heading */
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-heading h1 {
+    color: #25136b;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.contact-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Contact Form */
+
+.contact-form {
+    width: 60%;
+    padding: 35px;
+}
+
+.contact-form h2 {
+    color: #25136b;
+    margin-bottom: 25px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff8000;
+}
+
+/* Submit Button */
+
+.contact-form button {
+    background: #ff8000;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #e66b00;
+}
+
+/* Contact Information */
+
+.contact-info {
+    width: 40%;
+    padding: 40px 30px;
+    background: #25136b;
+    color: white;
+}
+
+.contact-info h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-info > p {
+    color: #ddd;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+}
+
+.info-item h3 {
+    color: #ff9d35;
+    margin-bottom:

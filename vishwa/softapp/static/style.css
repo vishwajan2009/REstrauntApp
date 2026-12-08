@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #e99085 50%,
+        #bba8ba 50%
+    );
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+
+.navbar {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    color: #3510a0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.navbar ul li a:hover {
+    color: #ff8000;
+}
+
+/* Search bar */
+
+.search {
+    display: flex;
+}
+
+.search input {
+    padding: 12px;
+    border: 2px solid #ff8000;
+    background: transparent;
+}
+
+.search button {
+    padding: 12px 25px;
+    background: #ff8000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Home page */
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 650px;
+    padding: 30px;
+}
+
+.content {
+    color: white;
+    max-width: 600px;
+}
+
+.content h1 {
+    font-size: 45px;
+    line-height: 1.5;
+}
+
+.content span {
+    color: #ff8000;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.join {
+    background: #ff8000;
+    padding: 13px 40px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+/* Login form */
+
+.login {
+    background: #231b1b;
+    width: 290px;
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+}
+
+.login h2 {
+    background: white;
+    color: #ff8000;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    background: transparent;
+    color: white;
+    border: none;
+    border-bottom: 2px solid #ff8000;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background: #ff8000;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* Product page */
+
+.products {
+    background: white;
+    width: 780px;
+    margin: 40px auto;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.product {
+    border: 2px solid black;
+    text-align: center;
+    background: white;
+    min-height: 250px;
+}
+
+.product h2 {
+    font-size: 18px;
+    margin: 20px 3px 10px;
+}
+
+.product p {
+    font-size: 15px;
+    padding: 5px;
+}
+
+/* Footer */
+
+footer {
+    background: red;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+}
+
+/* Responsive */
+
+@media(max-width: 800px) {
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .products {
+        width: 95%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        position: static;
+    }
+}
